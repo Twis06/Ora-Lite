@@ -1,0 +1,110 @@
+{
+  "source": "R10d / captured A10G replay",
+  "modes": {
+    "known": {
+      "ms": {
+        "n": 306,
+        "median": 30.256,
+        "p95": 31.0826,
+        "maximum": 31.9605,
+        "within_167_ms": 306
+      },
+      "all_mm": {
+        "n": 235,
+        "median": 12.9216,
+        "p95": 44.3415,
+        "maximum": 56.768,
+        "below_15_mm": 124
+      },
+      "grip_correct": 215,
+      "grip_steps": 235,
+      "blue_mm": {
+        "n": 115,
+        "median": 14.3844,
+        "p95": 49.7755,
+        "maximum": 56.768,
+        "below_15_mm": 58
+      },
+      "blue_closed_mm": {
+        "n": 75,
+        "median": 32.7265,
+        "p95": 52.646,
+        "maximum": 56.768,
+        "below_15_mm": 18
+      }
+    },
+    "shared": {
+      "ms": {
+        "n": 306,
+        "median": 24.6471,
+        "p95": 25.496,
+        "maximum": 25.9815,
+        "within_167_ms": 306
+      },
+      "all_mm": {
+        "n": 235,
+        "median": 32.3297,
+        "p95": 82.7791,
+        "maximum": 101.3712,
+        "below_15_mm": 55
+      },
+      "grip_correct": 215,
+      "grip_steps": 235,
+      "blue_mm": {
+        "n": 115,
+        "median": 28.8093,
+        "p95": 89.0139,
+        "maximum": 101.3712,
+        "below_15_mm": 27
+      },
+      "blue_closed_mm": {
+        "n": 75,
+        "median": 48.6916,
+        "p95": 93.7036,
+        "maximum": 101.3712,
+        "below_15_mm": 10
+      }
+    },
+    "official": {
+      "ms": {
+        "n": 31,
+        "median": 24.7903,
+        "p95": 25.6481,
+        "maximum": 25.7434,
+        "within_167_ms": 31
+      },
+      "all_mm": {
+        "n": 155,
+        "median": 17.7161,
+        "p95": 61.386,
+        "maximum": 73.5741,
+        "below_15_mm": 58
+      },
+      "grip_correct": 145,
+      "grip_steps": 155
+    }
+  },
+  "pooled_ms": {
+    "n": 643,
+    "median": 25.601,
+    "p95": 30.9803,
+    "maximum": 31.9605,
+    "within_167_ms": 643
+  },
+  "eight_fold_mm": {
+    "all": {
+      "n": 3210,
+      "median": 35.286,
+      "p95": 124.8117,
+      "maximum": 229.1895,
+      "below_15_mm": 561
+    },
+    "blue": {
+      "n": 1590,
+      "median": 32.0028,
+      "p95": 105.4761,
+      "maximum": 197.595,
+      "below_15_mm": 276
+    }
+  }
+}

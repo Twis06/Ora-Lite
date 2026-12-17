@@ -1,0 +1,22 @@
+name: Replay checks
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install '.[vision]'
+      - run: python -m unittest discover -s tests -v
+      - run: python ora_mlx/run.py --demo --dry-run
+      - run: ora-lite laptop --out laptop-result.json && diff -u docs/laptop.json laptop-result.json
+      - run: ora-lite report --out result.json && diff -u docs/reference.json result.json

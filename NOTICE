@@ -1,0 +1,13 @@
+Ora-Lite research preview
+
+This independent package uses nominal YAM Box camera geometry documented by amazon-far/Ora. The Python projection, tracking and pose refinement implementation is adapted for the Ora-Lite offline benchmark. It omits the upstream simulator, meshes, serving stack, datasets and pretrained weights.
+
+Upstream reference, amazon-far/Ora, Apache License 2.0
+Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+The third-party notices for the upstream distribution are linked in docs/redistribution.md. No affiliation or endorsement is implied.
+
+The offline Apple Silicon implementation adapts the Ora model interface to MLX,
+including checkpoint conversion, multimodal position handling, action routing
+and optional prefill optimizations. The pinned upstream code and model assets
+are obtained separately. MLX and MLX LM are dependencies from ml-explore.

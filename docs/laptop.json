@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "device": "Apple Silicon Mac (chip unspecified)",
+  "measurement_date": "2026-12-16",
+  "mode": "Ora-Lite v3 / adapted CPU / known setups",
+  "period_ms": 166.66666666666666,
+  "n": 306,
+  "median_ms": 10.6682,
+  "p95_ms": 19.2443,
+  "p99_ms": 20.3807,
+  "max_ms": 25.3373,
+  "within_period": 306
+}

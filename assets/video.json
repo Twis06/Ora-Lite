@@ -1,0 +1,17 @@
+{
+  "video": "h264",
+  "audio": "aac",
+  "frames": 900,
+  "width": 1920,
+  "height": 1080,
+  "seconds": 30.0,
+  "video_seconds": 30.0,
+  "fps": 30.0,
+  "audio_seconds": 30.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "peak": 0.8679192066192627,
+  "rms_db": -18.1942355314116,
+  "min_contrast": 29.805367406144782,
+  "sha256": "245cd5e6bebf2c8c3b2bd86843a1a313515ac3b907fea8d68a4a4c8c8a44132c"
+}

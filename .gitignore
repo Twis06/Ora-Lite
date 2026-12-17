@@ -1,0 +1,14 @@
+__pycache__/
+*.egg-info/
+*.py[cod]
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.tar.gz
+.venv/
+.ruff_cache/
+.pytest_cache/
+result.json
+dist/
+build/

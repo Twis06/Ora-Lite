@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling>=1.26,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ora-lite-bench"
+version = "0.1.0a0"
+description = "Recompute Ora-Lite latency traces and benchmark offline pose refinement"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+
+[project.scripts]
+ora-lite = "ora_lite.__main__:main"
+
+[project.optional-dependencies]
+vision = ["numpy>=2.1,<3", "opencv-python-headless==5.1.0.95"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ora_lite"]
+
+[tool.hatch.build.targets.sdist]
+include = ["ora_mlx/", "src/", "tests/", "docs/", "LICENSE", "NOTICE", "README.md", "CHANGELOG.md", "assets/"]
+
+[tool.ruff]
+line-length = 96
+target-version = "py312"
+[tool.ruff.lint]
+select = ["E4","E7","E9","F"]
+
+[tool.ruff.lint.per-file-ignores]
+"ora_mlx/adapter.py" = ["E402"]
